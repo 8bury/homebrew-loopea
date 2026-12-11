@@ -1,9 +1,9 @@
 cask "loopea" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.4.1"
-  sha256 arm:   "06945c00641a1854f5e407e8b876aab7c24f6c024a90506063b12ab726b87020",
-         intel: "f89a2f71d53925789cf5c0e84794aa721921f40dca928497fcffdecf5f3c725f"
+  version "0.4.2"
+  sha256 arm:   "5ef1dde285b6714762f85ce3c77e0faae727fd98656df31179508fd289a73c55",
+         intel: "2475e1696df16c067c5b0cfc7b0a0ca106ade7e4d2316e8d7399cf88d08761b7"
 
   url "https://downloads.useloopea.com/desktop/Loopea-#{version}-#{arch}.dmg"
   name "Loopea"
